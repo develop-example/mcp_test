@@ -50,3 +50,14 @@
 - Prompts：让 AI 有可复用的工作模板。
 
 另外还有 Sampling、Elicitation、Roots 等协议能力，后续再深入。
+
+### MCP test
+- server
+```
+uv run python server.py
+```
+
+- client
+```
+uv run python client.py
+```
