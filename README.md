@@ -61,3 +61,26 @@ uv run python server.py
 ```
 uv run python client.py
 ```
+
+### codex接入MCP
+- 整体架构
+![alt text](./pic/arch.png)
+
+- 配置codex(命令行注册)
+```
+codex mcp add my-python-server -- \
+full_path/mcp_test/.venv/bin/python \
+full_path/mcp_test/server.py
+```
+
+| 参数	| 作用 |
+| ----- | ------ |
+| codex mcp add	| 添加 MCP Server |
+| my-python-server |	自定义服务名称 |
+|--	| 分隔 Codex 参数与服务启动命令 |
+| .venv/bin/python |	指定 Python 解释器 |
+| server.py |	指定 MCP Server 程序 |
+
+- codex测试MCP
+
+![alt text](./pic/mcp.png)
